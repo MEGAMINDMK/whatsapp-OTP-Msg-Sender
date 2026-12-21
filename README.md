@@ -1,6 +1,3 @@
-# whatsapp-OTP-Msg-Sender
-whatsapp OTP / Msg Sender
-
 # WhatsApp OTP Sender
 
 Send OTP messages via WhatsApp Web using Selenium.
